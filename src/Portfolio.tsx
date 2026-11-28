@@ -31,7 +31,7 @@ const CV_PATH = "/cv/CV_Fahchouch_Mohammed.pdf";
 const GITHUB_URL = "https://github.com/fahchouchsm";
 const LINKEDIN_URL = "https://www.linkedin.com/in/fahchchouch-mohammed/";
 const EMAIL_ADDRESS = "fahchouchmd@gmail.com";
-const PHONE_NUMBER = "+212 600 242 374";
+const PHONE_NUMBER = "+212 600 422 374";
 
 function ProjectDialog({
   project,
@@ -325,6 +325,15 @@ export default function Portfolio() {
                 {link.label}
               </a>
             ))}
+            <a
+              href={CV_PATH}
+              download
+              className="btn btn-secondary btn-sm nav-mobile-cv"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <Download size={14} />
+              {lang === "fr" ? "Télécharger CV" : "Download CV"}
+            </a>
           </nav>
 
           <div className="header-actions">

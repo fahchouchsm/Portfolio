@@ -84,8 +84,8 @@ test("SOLID explanations and contact actions are usable", async ({ page }) => {
     page.getByRole("link", { name: "fahchouchmd@gmail.com", exact: true }),
   ).toHaveAttribute("href", "mailto:fahchouchmd@gmail.com");
   await expect(
-    page.getByRole("link", { name: "+212 600 242 374" }),
-  ).toHaveAttribute("href", "tel:+212600242374");
+    page.getByRole("link", { name: "+212 600 422 374" }),
+  ).toHaveAttribute("href", "tel:+212600422374");
   await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.getByRole("button", { name: "Copier l’adresse email" }).click();
   await expect(page.getByText("Copié !", { exact: true })).toBeVisible();
