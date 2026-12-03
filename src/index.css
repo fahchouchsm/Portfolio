@@ -258,9 +258,12 @@
 }
 
 @media (min-width: 64rem) {
+  .header-inner {
+    gap: var(--space-lg);
+  }
+
   .brand-link {
-    flex: 0 1 auto;
-    max-width: 240px;
+    flex: 0 0 auto;
   }
 
   .brand-role {
@@ -277,7 +280,7 @@
     padding: 0 var(--space-md);
   }
 
-  .nav-mobile-cv {
+  .btn.nav-mobile-cv {
     display: none;
   }
 
@@ -293,31 +296,24 @@
     flex-direction: row;
     align-items: center;
     padding: 0;
-    gap: var(--space-md);
+    gap: clamp(1rem, 1.4vw, 1.5rem);
     box-shadow: none;
     flex-shrink: 0;
   }
 
   .nav-link {
     min-height: auto;
+    padding-block: 4px;
   }
 }
 
 @media (min-width: 78rem) {
-  .brand-link {
-    max-width: none;
-  }
-
   .brand-role {
     display: block;
   }
 
   .site-nav {
     gap: var(--space-lg);
-  }
-
-  .header-actions {
-    gap: var(--space-sm);
   }
 }
 
