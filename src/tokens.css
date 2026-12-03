@@ -36,13 +36,14 @@
   --dur-short: 200ms;
   --dur-long: 380ms;
 
-  /* Layout Widths */
+  /* Layout Widths (Fluid by default, breakpoints by exception) */
   --container: 1160px;
-  --gutter: 24px;
-  --gap-columns: 24px;
-  --section-gap-s: 48px;
-  --section-gap: 76px;
-  --section-gap-l: 104px;
+  --header-height: 72px;
+  --gutter: clamp(1rem, 0.75rem + 1.25vw, 1.5rem);
+  --gap-columns: clamp(1rem, 0.75rem + 1.25vw, 1.5rem);
+  --section-gap-s: clamp(2.5rem, 1.8rem + 2.5vw, 3.5rem);
+  --section-gap: clamp(3.25rem, 2.25rem + 3.5vw, 4.75rem);
+  --section-gap-l: clamp(4rem, 2.75rem + 4.5vw, 6.5rem);
 
   /* Z-Index Hierarchy */
   --z-base: 1;

@@ -82,6 +82,8 @@ export const GithubHeatMap: React.FC<{ username: string; lang?: "fr" | "en" }> =
         src={`https://ghchart.rshah.org/26a641/${username}`}
         alt="Graphique des contributions GitHub"
         className="github-chart-img github-chart-dark-fallback"
+        width={860}
+        height={128}
         loading="lazy"
         onError={() => setImgFailed(true)}
       />
